@@ -1,0 +1,19 @@
+/* import font from public folder */
+@font-face {
+  font-family: "LamerHeadline";
+  src: url("/Fonts/lamerheadline-white.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* utility class for using the font */
+.font-lamer-headline {
+  font-family: "LamerHeadline", serif;
+}
+
+/* (optional) agar headings me directly chahiye */
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "LamerHeadline", serif;
+  }
+}
